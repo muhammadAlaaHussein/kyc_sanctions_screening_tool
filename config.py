@@ -12,8 +12,7 @@ APP_NAME = "KYC & Sanctions Screening Tool"
 APP_VERSION = "1.0.0"
 APP_DESCRIPTION = "Automated Customer Due Diligence and Sanctions Screening"
 DEVELOPER_NAME = "Muhammad Alaa Lotfy Hussein"
-DEVELOPER_EMAIL = "muhammadalaa.rt@gmail.com"
-DEVELOPER_PHONE = "+201034024403"
+DEVELOPER_EMAIL = "muhammadalaa.rt@gmail.com"
 COPYRIGHT_YEAR = datetime.now().year
 
 # ==================== DATABASE CONFIGURATION ====================
