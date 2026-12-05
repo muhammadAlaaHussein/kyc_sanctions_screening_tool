@@ -740,7 +740,6 @@ class KYCScreeningTool:
         Support:
         For issues or questions, contact:
         - Email: {config.DEVELOPER_EMAIL}
-        - Phone: {config.DEVELOPER_PHONE}
         
         Version: {config.APP_VERSION}
         Last Updated: {datetime.now().strftime('%Y-%m-%d')}
