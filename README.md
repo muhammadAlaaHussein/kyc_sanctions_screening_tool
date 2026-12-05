@@ -1,9 +1,9 @@
 # 🔍 KYC & Sanctions Screening Tool
 
-[https://img.shields.io/badge/python-3.8%2B-blue]
-[https://img.shields.io/badge/database-SQLite-lightgrey]
-[https://img.shields.io/badge/license-MIT-green]
-[https://img.shields.io/badge/status-active-success]
+[[https://img.shields.io/badge/python-3.8%2B-blue](https://img.shields.io/badge/python-3.8%2B-blue)]
+[[https://img.shields.io/badge/database-SQLite-lightgrey](https://img.shields.io/badge/database-SQLite-lightgrey)]
+[[https://img.shields.io/badge/license-MIT-green](https://img.shields.io/badge/license-MIT-green)]
+[[https://img.shields.io/badge/status-active-success](https://img.shields.io/badge/status-active-success)]
 
 A Python-based **Know Your Customer (KYC)** and **Sanctions Screening** CLI application built with a relational SQLite backend. Designed to simulate core Customer Due Diligence (CDD), watchlist screening, bilingual Arabic/English name matching, and risk-based scoring workflows used in AML/Compliance operations.
 
@@ -45,13 +45,18 @@ The schema (`database.py`) initializes seven interconnected tables:
 ### Installation & Run
 ```bash
 # Clone the repository
-git clone [https://github.com/muhammadAlaaHussein/kyc_sanctions_screening_tool.git](https://github.com/muhammadAlaaHussein/kyc_sanctions_screening_tool.git)
+git clone https://github.com/muhammadAlaaHussein/kyc_sanctions_screening_tool.git
 
 # Navigate to project directory
 cd kyc_sanctions_screening_tool
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Run the application
+python kyc_screening.py
+```
+
 ---
 
 ## 📂 Project Structure
@@ -77,7 +82,4 @@ All sanctions entries, customer profiles, and screening scenarios included in th
 
 **Muhammad A. Hussein**  
 Email: muhammadalaa.rt@gmail.com  
-LinkedIn: [linkedin.com/in/muhammad-alaa-](https://www.linkedin.com/in/muhammad-alaa-/) 
-
-# Run the application
-python kyc_screening.py
+LinkedIn: [linkedin.com/in/muhammad-alaa-](https://www.linkedin.com/in/muhammad-alaa-/)
