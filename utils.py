@@ -144,9 +144,14 @@ class StringUtils:
         if not name1 or not name2:
             return False, 0.0
         
-        # Normalize names
-        norm1 = StringUtils.normalize_english(name1)
-        norm2 = StringUtils.normalize_english(name2)
+# Normalize names based on script (Arabic vs English)
+        is_arabic = bool(re.search(r'[\u0600-\u06FF]', f"{name1} {name2}"))
+        if is_arabic:
+            norm1 = StringUtils.normalize_arabic(name1)
+            norm2 = StringUtils.normalize_arabic(name2)
+        else:
+            norm1 = StringUtils.normalize_english(name1)
+            norm2 = StringUtils.normalize_english(name2)
         
         # Calculate multiple similarity metrics
         ratio = StringUtils.similarity_ratio(norm1, norm2)
