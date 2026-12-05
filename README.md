@@ -1,10 +1,5 @@
 # 🔍 KYC & Sanctions Screening Tool
 
-[https://img.shields.io/badge/python-3.8%2B-blue]
-[https://img.shields.io/badge/database-SQLite-lightgrey]
-[https://img.shields.io/badge/license-MIT-green]
-[https://img.shields.io/badge/status-active-success]
-
 A Python-based **Know Your Customer (KYC)** and **Sanctions Screening** CLI application built with a relational SQLite backend. Designed to simulate core Customer Due Diligence (CDD), watchlist screening, bilingual Arabic/English name matching, and risk-based scoring workflows used in AML/Compliance operations.
 
 ---
